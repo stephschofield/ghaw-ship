@@ -1,0 +1,15 @@
+{
+  "description": "Repository-owned PR review, bounded repairs, and policy checks powered by GitHub Agentic Workflows. Local preview; disabled by default, with no auto-merge.",
+  "topics": [
+    "github-agentic-workflows",
+    "github-actions",
+    "github-copilot",
+    "ai-code-review",
+    "pull-requests",
+    "pr-automation",
+    "code-repair",
+    "policy-as-code",
+    "developer-tools",
+    "nodejs"
+  ]
+}
