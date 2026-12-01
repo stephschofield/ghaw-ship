@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "routinePrefixes": ["docs/", "README.md"],
+  "maxFiles": 10,
+  "maxLines": 300,
+  "requiredChecks": [],
+  "owners": [
+    { "prefix": "docs/", "logins": ["stephschofield"] },
+    { "prefix": "README.md", "logins": ["stephschofield"] }
+  ],
+  "sensitivePatterns": ["auth", "permission", "secret", "credential", "migration", "payment", "package-lock", "requirements", "Dockerfile", "CODEOWNERS", "AGENTS.md"],
+  "requireKnownRules": true
+}

@@ -1,0 +1,4 @@
+{"phase": "start", "stage": "scope", "ts": "2026-12-01T18:06:49.403585+00:00"}
+{"facts": {"depth": "full", "helper_ignores_explicit_untracked": true, "size_band": "unknown"}, "phase": "end", "stage": "scope", "ts": "2026-12-01T18:06:49.913463+00:00"}
+{"phase": "start", "stage": "select", "ts": "2026-12-01T18:06:49.913463+00:00"}
+{"facts": {"native_subagent_launcher": "unavailable"}, "phase": "end", "stage": "select", "ts": "2026-12-01T18:06:50.473165+00:00"}

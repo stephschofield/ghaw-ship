@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "enabled": false,
+  "approvalMode": "observe",
+  "publication": { "reviews": false, "checks": false, "repairs": false, "approvals": false },
+  "enrollmentLabel": "ghaw-ship",
+  "repairLabel": "ghaw-ship:repair",
+  "defaultDepth": "standard",
+  "baseBranches": ["main"],
+  "reviewRoles": ["admin", "maintain", "write"],
+  "controlRoles": ["admin", "maintain"],
+  "trustedBots": [],
+  "ciWorkflows": [],
+  "stateBranch": "ghaw-ship-state",
+  "limits": {
+    "agentInvocationsPerDay": 10,
+    "repairAttemptsPerPr": 2,
+    "repairAttemptsPerHead": 1,
+    "repairFiles": 5,
+    "repairLines": 200,
+    "files": 300,
+    "contextBytes": 1000000,
+    "findings": 20,
+    "apiPages": 10
+  },
+  "profiles": {
+    "quick": { "minutes": 5, "turns": 20, "credits": 25, "passes": 1 },
+    "standard": { "minutes": 10, "turns": 40, "credits": 75, "passes": 1 },
+    "deep": { "minutes": 20, "turns": 60, "credits": 150, "passes": 2 }
+  },
+  "repairPrefixes": ["src/", "lib/", "tests/", "docs/", "README.md"],
+  "protectedPrefixes": [".github/", ".git", ".codex/", ".agents/", "scripts/ghaw-ship/", "AGENTS.md", "CODEOWNERS", "SECURITY.md"],
+  "test": {
+    "image": "",
+    "command": ["node", "--test"],
+    "seconds": 300
+  },
+  "approverLogin": "",
+  "repairLogin": ""
+}

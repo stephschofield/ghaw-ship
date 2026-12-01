@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "binding": {
+    "repository": "owner/repo",
+    "pr": 1,
+    "head": "1111111111111111111111111111111111111111",
+    "base": "2222222222222222222222222222222222222222",
+    "policySha": "3333333333333333333333333333333333333333",
+    "configSha": "4444444444444444444444444444444444444444"
+  },
+  "complete": true,
+  "findings": [],
+  "rejected": [],
+  "summary": "Synthetic complete review."
+}

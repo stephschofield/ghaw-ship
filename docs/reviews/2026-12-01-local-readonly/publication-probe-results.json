@@ -1,0 +1,8 @@
+{
+  "probe": "observation-deduplicates-enforcement",
+  "firstMode": "observe",
+  "secondMode": "enforce",
+  "secondPublicationWrites": 0,
+  "policyCheckPublished": false,
+  "unsafeBehaviorReproduced": true
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "workflow": "ship-discover.md",
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "workflow": "ship-steward.md",
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "workflow": "ship-validate.md",
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+]

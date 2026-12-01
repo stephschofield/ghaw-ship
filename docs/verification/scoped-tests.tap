@@ -1,0 +1,262 @@
+TAP version 13
+# Subtest: real container denies credentials, network, root, source writes and Docker access
+ok 1 - real container denies credentials, network, root, source writes and Docker access
+  ---
+  duration_ms: 3490.6281
+  type: 'test'
+  ...
+# Subtest: repository budget is shared across PRs and duplicate events reserve nothing twice
+ok 2 - repository budget is shared across PRs and duplicate events reserve nothing twice
+  ---
+  duration_ms: 11.2515
+  type: 'test'
+  ...
+# Subtest: automatic forks, disabled activation, and unenrolled repairs never invoke a model
+ok 3 - automatic forks, disabled activation, and unenrolled repairs never invoke a model
+  ---
+  duration_ms: 8.568
+  type: 'test'
+  ...
+# Subtest: a follow-up head is reviewed instead of repeatedly repairing already-consumed feedback
+ok 4 - a follow-up head is reviewed instead of repeatedly repairing already-consumed feedback
+  ---
+  duration_ms: 3.2041
+  type: 'test'
+  ...
+# Subtest: edited and unauthorized comments cannot act as commands
+ok 5 - edited and unauthorized comments cannot act as commands
+  ---
+  duration_ms: 3.9132
+  type: 'test'
+  ...
+# Subtest: publication sees a stop arriving after claim and sends no mutation
+ok 6 - publication sees a stop arriving after claim and sends no mutation
+  ---
+  duration_ms: 3.5348
+  type: 'test'
+  ...
+# Subtest: network ambiguity keeps publication locked rather than retrying the mutation
+ok 7 - network ambiguity keeps publication locked rather than retrying the mutation
+  ---
+  duration_ms: 2.7227
+  type: 'test'
+  ...
+# Subtest: mode observe arriving after claim revokes a pending enforced write
+ok 8 - mode observe arriving after claim revokes a pending enforced write
+  ---
+  duration_ms: 12.7455
+  type: 'test'
+  ...
+# Subtest: out-of-order CI and recursive workflow events are rejected using live run data
+ok 9 - out-of-order CI and recursive workflow events are rejected using live run data
+  ---
+  duration_ms: 2.8016
+  type: 'test'
+  ...
+# Subtest: checked-in configuration is inert and valid
+ok 10 - checked-in configuration is inert and valid
+  ---
+  duration_ms: 21.488
+  type: 'test'
+  ...
+# Subtest: commands are exact, bounded, and do not accept prose authority
+ok 11 - commands are exact, bounded, and do not accept prose authority
+  ---
+  duration_ms: 0.9689
+  type: 'test'
+  ...
+# Subtest: authorization comes from current permissions, not claimed affiliation
+ok 12 - authorization comes from current permissions, not claimed affiliation
+  ---
+  duration_ms: 10.8362
+  type: 'test'
+  ...
+# Subtest: evidence bindings reject changes in head, base, policy, config, and repository
+ok 13 - evidence bindings reject changes in head, base, policy, config, and repository
+  ---
+  duration_ms: 1.3627
+  type: 'test'
+  ...
+# Subtest: clean complete review is eligible; observe remains an observation
+ok 14 - clean complete review is eligible; observe remains an observation
+  ---
+  duration_ms: 5.3059
+  type: 'test'
+  ...
+# Subtest: unknown, stale, failed and absent evidence fails closed
+ok 15 - unknown, stale, failed and absent evidence fails closed
+  ---
+  duration_ms: 49.3497
+  type: 'test'
+  ...
+# Subtest: policy changes, forks, ownership, failed checks and validated findings need a human
+ok 16 - policy changes, forks, ownership, failed checks and validated findings need a human
+  ---
+  duration_ms: 21.7118
+  type: 'test'
+  ...
+# Subtest: stop is sticky, old resume cannot undo it, duplicates and out-of-order commands do not change state
+ok 17 - stop is sticky, old resume cannot undo it, duplicates and out-of-order commands do not change state
+  ---
+  duration_ms: 1.9544
+  type: 'test'
+  ...
+# Subtest: reservations are idempotent and budgets do not reset on bot heads
+ok 18 - reservations are idempotent and budgets do not reset on bot heads
+  ---
+  duration_ms: 3.7735
+  type: 'test'
+  ...
+# Subtest: a publisher is exclusive and unknown in-flight outcomes require reconciliation
+ok 19 - a publisher is exclusive and unknown in-flight outcomes require reconciliation
+  ---
+  duration_ms: 1.0009
+  type: 'test'
+  ...
+# Subtest: repair proposals are content, never executable instructions or unrestricted paths
+ok 20 - repair proposals are content, never executable instructions or unrestricted paths
+  ---
+  duration_ms: 16.2683
+  type: 'test'
+  ...
+# Subtest: HTTP errors never echo credentials or untrusted server content
+ok 21 - HTTP errors never echo credentials or untrusted server content
+  ---
+  duration_ms: 47.9088
+  type: 'test'
+  ...
+# Subtest: pagination does not silently truncate evidence
+ok 22 - pagination does not silently truncate evidence
+  ---
+  duration_ms: 2.3914
+  type: 'test'
+  ...
+# Subtest: state writes use compare-and-swap and never initialize missing state implicitly
+ok 23 - state writes use compare-and-swap and never initialize missing state implicitly
+  ---
+  duration_ms: 1.3788
+  type: 'test'
+  ...
+# Subtest: ambiguous state write is not blindly retried
+ok 24 - ambiguous state write is not blindly retried
+  ---
+  duration_ms: 0.6287
+  type: 'test'
+  ...
+# Subtest: unrelated ref movement does not authorize retrying an ambiguous mutation
+ok 25 - unrelated ref movement does not authorize retrying an ambiguous mutation
+  ---
+  duration_ms: 1.0693
+  type: 'test'
+  ...
+# Subtest: known credential shapes are removed from external feedback
+ok 26 - known credential shapes are removed from external feedback
+  ---
+  duration_ms: 0.5533
+  type: 'test'
+  ...
+# Subtest: GitHub APPROVED alone does not prove a required HUMAN review
+ok 27 - GitHub APPROVED alone does not prove a required HUMAN review
+  ---
+  duration_ms: 1.2554
+  type: 'test'
+  ...
+# Subtest: observe publication sends COMMENT and neutral check, never APPROVE
+ok 28 - observe publication sends COMMENT and neutral check, never APPROVE
+  ---
+  duration_ms: 118.6912
+  type: 'test'
+  ...
+# Subtest: staged mode produces a decision but no review or check writes
+ok 29 - staged mode produces a decision but no review or check writes
+  ---
+  duration_ms: 46.0035
+  type: 'test'
+  ...
+# Subtest: enforcement requires its independent gate and records the exact head
+ok 30 - enforcement requires its independent gate and records the exact head
+  ---
+  duration_ms: 54.1877
+  type: 'test'
+  ...
+# Subtest: approval uses a separate identity and never bypasses author identity checks
+ok 31 - approval uses a separate identity and never bypasses author identity checks
+  ---
+  duration_ms: 53.3963
+  type: 'test'
+  ...
+# Subtest: approval is blocked without stale-review dismissal even when GitHub otherwise reports eligibility
+ok 32 - approval is blocked without stale-review dismissal even when GitHub otherwise reports eligibility
+  ---
+  duration_ms: 38.1159
+  type: 'test'
+  ...
+# Subtest: a similarly named check from another App does not authorize approval
+ok 33 - a similarly named check from another App does not authorize approval
+  ---
+  duration_ms: 26.4389
+  type: 'test'
+  ...
+# Subtest: self-approval and changed heads produce no mutation
+ok 34 - self-approval and changed heads produce no mutation
+  ---
+  duration_ms: 47.5952
+  type: 'test'
+  ...
+# Subtest: actual Git plumbing creates the tested tree without changing the source branch
+ok 35 - actual Git plumbing creates the tested tree without changing the source branch
+  ---
+  duration_ms: 5530.9105
+  type: 'test'
+  ...
+# Subtest: actual conflicting branches produce an append-only two-parent repair tree
+ok 36 - actual conflicting branches produce an append-only two-parent repair tree
+  ---
+  duration_ms: 5307.1514
+  type: 'test'
+  ...
+# Subtest: repair line limits and signing restrictions cause escalation instead of unsafe fallback
+ok 37 - repair line limits and signing restrictions cause escalation instead of unsafe fallback
+  ---
+  duration_ms: 4016.4294
+  type: 'test'
+  ...
+# Subtest: all generated agent jobs remain read-only and do not receive mutation credentials
+ok 38 - all generated agent jobs remain read-only and do not receive mutation credentials
+  ---
+  duration_ms: 136.2306
+  type: 'test'
+  ...
+# Subtest: repair verification is separate and publication depends on it
+ok 39 - repair verification is separate and publication depends on it
+  ---
+  duration_ms: 3.399
+  type: 'test'
+  ...
+# Subtest: reusable workflow callers grant every generated job permission without granting the agent writes
+ok 40 - reusable workflow callers grant every generated job permission without granting the agent writes
+  ---
+  duration_ms: 12.981
+  type: 'test'
+  ...
+# Subtest: event bridge executes no head code, uses no secrets, and carries no trusted artifacts
+ok 41 - event bridge executes no head code, uses no secrets, and carries no trusted artifacts
+  ---
+  duration_ms: 2.5946
+  type: 'test'
+  ...
+# Subtest: developer entrypoint is preview-only unless dispatch is explicitly requested
+ok 42 - developer entrypoint is preview-only unless dispatch is explicitly requested
+  ---
+  duration_ms: 1.2104
+  type: 'test'
+  ...
+1..42
+# tests 42
+# suites 0
+# pass 42
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 15222.764

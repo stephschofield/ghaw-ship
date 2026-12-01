@@ -1,0 +1,251 @@
+✔ repository budget is shared across PRs and duplicate events reserve nothing twice (10.0154ms)
+✔ automatic forks, disabled activation, and unenrolled repairs never invoke a model (7.7527ms)
+✔ a follow-up head is reviewed instead of repeatedly repairing already-consumed feedback (3.6587ms)
+✔ edited and unauthorized comments cannot act as commands (4.2129ms)
+✔ publication sees a stop arriving after claim and sends no mutation (5.2943ms)
+✔ network ambiguity keeps publication locked rather than retrying the mutation (3.8197ms)
+✔ mode observe arriving after claim revokes a pending enforced write (2.6126ms)
+✔ out-of-order CI and recursive workflow events are rejected using live run data (1.971ms)
+✔ checked-in configuration is inert and valid (9.9819ms)
+✔ commands are exact, bounded, and do not accept prose authority (1.9583ms)
+✔ authorization comes from current permissions, not claimed affiliation (2.8416ms)
+✔ evidence bindings reject changes in head, base, policy, config, and repository (2.4465ms)
+✔ clean complete review is eligible; observe remains an observation (7.8486ms)
+✔ unknown, stale, failed and absent evidence fails closed (36.4571ms)
+✔ policy changes, forks, ownership, failed checks and validated findings need a human (16.6124ms)
+✔ stop is sticky, old resume cannot undo it, duplicates and out-of-order commands do not change state (1.8782ms)
+✔ reservations are idempotent and budgets do not reset on bot heads (4.2336ms)
+✔ a publisher is exclusive and unknown in-flight outcomes require reconciliation (1.1644ms)
+✔ repair proposals are content, never executable instructions or unrestricted paths (18.9753ms)
+✔ HTTP errors never echo credentials or untrusted server content (50.6489ms)
+✔ pagination does not silently truncate evidence (2.499ms)
+✔ state writes use compare-and-swap and never initialize missing state implicitly (1.4616ms)
+✔ ambiguous state write is not blindly retried (0.7527ms)
+✔ unrelated ref movement does not authorize retrying an ambiguous mutation (0.8653ms)
+✔ known credential shapes are removed from external feedback (0.5861ms)
+✖ GitHub APPROVED alone does not prove a required HUMAN review (2.0172ms)
+✔ observe publication sends COMMENT and neutral check, never APPROVE (103.4876ms)
+✔ staged mode produces a decision but no review or check writes (32.4241ms)
+✔ enforcement requires its independent gate and records the exact head (30.6029ms)
+✔ approval uses a separate identity and never bypasses author identity checks (32.604ms)
+✔ self-approval and changed heads produce no mutation (65.2057ms)
+✖ all generated agent jobs remain read-only and do not receive mutation credentials (7.6712ms)
+✔ repair verification is separate and publication depends on it (2.8493ms)
+✔ reusable workflow callers grant every generated job permission without granting the agent writes (15.7806ms)
+✔ event bridge executes no head code, uses no secrets, and carries no trusted artifacts (2.7973ms)
+✔ developer entrypoint is preview-only unless dispatch is explicitly requested (0.9832ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 34
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 801.4017
+
+✖ failing tests:
+
+test at tests\github.test.mjs:54:1
+✖ GitHub APPROVED alone does not prove a required HUMAN review (2.0172ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  true !== false
+
+      at TestContext.<anonymous> (file:///C:/Users/sschofield/repos/ghaw-ship/docs/reviews/2026-12-01-local-readonly/snapshot/tests/github.test.mjs:63:10)
+      at async Test.run (node:internal/test_runner/test:1313:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: true,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\workflows.test.mjs:14:1
+✖ all generated agent jobs remain read-only and do not receive mutation credentials (7.6712ms)
+  AssertionError [ERR_ASSERTION]: The input was expected to not match the regular expression /: write/. Input:
+
+  '  conclusion:\n' +
+    '    name: conclusion\n' +
+    '    needs:\n' +
+    '      - activation\n' +
+    '      - agent\n' +
+    '      - detection\n' +
+    '      - record_discovery\n' +
+    '      - safe_outputs\n' +
+    '    if: >\n' +
+    "      always() && (needs.agent.result != 'skipped' || needs.activation.result == 'failure' || needs.activation.outputs.lockdown_check_failed == 'true' ||\n" +
+    "      needs.activation.outputs.oauth_token_check_failed == 'true' || needs.activation.outputs.stale_lock_file_failed == 'true' ||\n" +
+    "      needs.activation.outputs.secret_verification_result == 'failed' || needs.activation.outputs.daily_ai_credits_exceeded == 'true' ||\n" +
+    "      needs.activation.outputs.daily_ai_credits_guardrail_status == 'structural_error' || needs.activation.outputs.daily_ai_credits_guardrail_status == 'transient_error')\n" +
+    '    runs-on: ubuntu-slim\n' +
+    '    # Permissions for the conclusion job (workflow permissions default to none).\n' +
+    '    permissions:\n' +
+    '      actions: read # Read workflow runs and artifacts for workflow context.\n' +
+    '    concurrency:\n' +
+    '      group: "gh-aw-conclusion-ship-discover"\n' +
+    '      cancel-in-progress: false\n' +
+    '      queue: max\n' +
+    '    env:\n' +
+    '      GH_AW_JOB_DISPLAY_NAMES: "{\\"activation\\":\\"activation\\",\\"agent\\":\\"agent\\",\\"conclusion\\":\\"conclusion\\",\\"detection\\":\\"detection\\",\\"pre_activation\\":\\"pre_activation\\",\\"record_discovery\\":\\"record_discovery\\",\\"safe_outputs\\":\\"safe_outputs\\"}"\n' +
+    '      GH_AW_JOB_RESULTS: "{\\"activation\\":{\\"result\\":\\"${{ needs.activation.result }}\\"},\\"agent\\":{\\"result\\":\\"${{ needs.agent.result }}\\"},\\"detection\\":{\\"result\\":\\"${{ needs.detection.result }}\\"},\\"record_discovery\\":{\\"result\\":\\"${{ needs.record_discovery.result }}\\"},\\"safe_outputs\\":{\\"result\\":\\"${{ needs.safe_outputs.result }}\\"}}"\n' +
+    '      GH_AW_JOB_TIMING_ELIGIBLE: "{\\"activation\\":true,\\"agent\\":true,\\"conclusion\\":true,\\"detection\\":true,\\"pre_activation\\":true,\\"record_discovery\\":true,\\"safe_outputs\\":true}"\n' +
+    '      GH_AW_RUNTIME_FEATURES: ${{ vars.GH_AW_RUNTIME_FEATURES }}\n' +
+    '    outputs:\n' +
+    '      incomplete_count: ${{ steps.report_incomplete.outputs.incomplete_count }}\n' +
+    '      noop_comment_body: ${{ steps.noop.outputs.noop_comment_body }}\n' +
+    '      noop_message: ${{ steps.noop.outputs.noop_message }}\n' +
+    '      tools_reported: ${{ steps.missing_tool.outputs.tools_reported }}\n' +
+    '      total_count: ${{ steps.missing_tool.outputs.total_count }}\n' +
+    '    steps:\n' +
+    '      - name: Setup Scripts\n' +
+    '        id: setup\n' +
+    '        uses: github/gh-aw-actions/setup@53d0749e19424a918acd82b4d140264ce48f2f14 # v1.2.2\n' +
+    '        with:\n' +
+    '          destination: ${{ runner.temp }}/gh-aw/actions\n' +
+    '          job-name: ${{ github.job }}\n' +
+    '          trace-id: ${{ needs.activation.outputs.setup-trace-id }}\n' +
+    '          parent-span-id: ${{ needs.activation.outputs.setup-parent-span-id || needs.activation.outputs.setup-span-id }}\n' +
+    '        env:\n' +
+    '          GH_AW_SETUP_WORKFLOW_NAME: "Ship discover"\n' +
+    '          GH_AW_CURRENT_WORKFLOW_REF: ${{ github.repository }}/.github/workflows/ship-discover.lock.yml@${{ github.ref }}\n' +
+    '          GH_AW_INFO_VERSION: "1.0.103"\n' +
+    '          GH_AW_INFO_AWF_VERSION: "v0.29.11"\n' +
+    '          GH_AW_INFO_ENGINE_ID: "copilot"\n' +
+    '          GH_AW_SETUP_AW_CONTEXT: ${{ inputs.aw_context }}\n' +
+    '      - name: Download agent output artifact\n' +
+    '        id: download-agent-output\n' +
+    '        continue-on-error: true\n' +
+    '        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2\n' +
+    '        with:\n' +
+    '          pattern: "{${{ needs.activation.outputs.artifact_prefix }}agent,${{ needs.activation.outputs.artifact_prefix }}agent-output-fallback}"\n' +
+    '          merge-multiple: true\n' +
+    '          path: /tmp/gh-aw/\n' +
+    '      - name: Setup agent output environment variable\n' +
+    '        id: setup-agent-output-env\n' +
+    "        if: steps.download-agent-output.outcome == 'success'\n" +
+    '        run: |\n' +
+    '          mkdir -p /tmp/gh-aw/\n' +
+    '          find "/tmp/gh-aw/" -type f -print\n' +
+    '          if [ -f "/tmp/gh-aw/agent_output.json" ]; then\n' +
+    '            echo "GH_AW_AGENT_OUTPUT=/tmp/gh-aw/agent_output.json" >> "$GITHUB_OUTPUT"\n' +
+    '          fi\n' +
+    '      - name: Download workflow metadata\n' +
+    '        if: always()\n' +
+    '        continue-on-error: true\n' +
+    '        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2\n' +
+    '        with:\n' +
+    '          name: ${{ needs.activation.outputs.artifact_prefix }}info\n' +
+    '          path: /tmp/gh-aw/\n' +
+    '      - name: Restore runtime model metadata\n' +
+    '        if: always()\n' +
+    '        run: |\n' +
+    '          if [ -f /tmp/gh-aw/runtime/aw_info.json ]; then cp /tmp/gh-aw/runtime/aw_info.json /tmp/gh-aw/aw_info.json; fi\n' +
+    '      - name: Warn if threat detection produced no verdict\n' +
+    "        if: always() && needs.detection.result != 'skipped' && (needs.detection.outputs.detection_reason == 'agent_failure' || needs.detection.outputs.detection_reason == 'parse_error' || needs.detection.outputs.detection_conclusion == '')\n" +
+    '        run: echo "::warning::Threat detection produced no security verdict. Review the detection job logs before trusting the agent outputs."\n' +
+    '      - name: Download detection artifact\n' +
+    '        id: download-detection-artifact\n' +
+    '        continue-on-error: true\n' +
+    '        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2\n' +
+    '        with:\n' +
+    '          name: ${{ needs.activation.outputs.artifact_prefix }}detection\n' +
+    '          path: /tmp/gh-aw/threat-detection/\n' +
+    '      - name: Download Safe Outputs Items Manifest\n' +
+    '        id: download-safe-outputs-manifest\n' +
+    '        if: always()\n' +
+    '        continue-on-error: true\n' +
+    '        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2\n' +
+    '        with:\n' +
+    '          pattern: ${{ needs.activation.outputs.artifact_prefix }}safe-outputs-items\n' +
+    '          merge-multiple: true\n' +
+    '          path: /tmp/gh-aw/\n' +
+    '      - name: Process no-op messages\n' +
+    '        id: noop\n' +
+    '        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0\n' +
+    '        env:\n' +
+    '          GH_AW_AGENT_OUTPUT: ${{ steps.setup-agent-output-env.outputs.GH_AW_AGENT_OUTPUT }}\n' +
+    '          GH_AW_NOOP_MAX: "2"\n' +
+    '          GH_AW_WORKFLOW_NAME: "Ship discover"\n' +
+    '          GH_AW_WORKFLOW_SOURCE_URL: "${{ github.server_url }}/${{ github.repository }}/blob/${{ github.ref_name }}/.github/workflows/ship-discover.md"\n' +
+    '          GH_AW_ENGINE_ID: "copilot"\n' +
+    '          GH_AW_ENGINE_MODEL: "gpt-5.4"\n' +
+    '          GH_AW_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}\n' +
+    '          GH_AW_AGENT_CONCLUSION: ${{ needs.agent.result }}\n' +
+    '          GH_AW_NOOP_REPORT_AS_ISSUE: "false"\n' +
+    '          GH_AW_AIC: ${{ needs.agent.outputs.aic }}\n' +
+    '          GH_AW_THREAT_DETECTION_AIC: ${{ needs.detection.outputs.aic }}\n' +
+    '          GH_AW_AMBIENT_CONTEXT: ${{ needs.agent.outputs.ambient_context }}\n' +
+    '          GH_AW_WORKFLOW_ID: "ship-discover"\n' +
+    '        with:\n' +
+    '          github-token: ${{ secrets.GH_AW_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}\n' +
+    '          script: |\n' +
+    "            const path = require('path');\n" +
+    "            const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');\n" +
+    "            const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));\n" +
+    '            setupGlobals(core, github, context, exec, io, getOctokit);\n' +
+    "            const { main } = require(path.join(actionsDir, 'handle_noop_message.cjs'));\n" +
+    '            await main();\n' +
+    '      - name: Record missing tool\n' +
+    '        id: missing_tool\n' +
+    '        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0\n' +
+    '        env:\n' +
+    '          GH_AW_AGENT_OUTPUT: ${{ steps.setup-agent-output-env.outputs.GH_AW_AGENT_OUTPUT }}\n' +
+    '          GH_AW_MISSING_TOOL_CREATE_ISSUE: "false"\n' +
+    '          GH_AW_MISSING_TOOL_TITLE_PREFIX: "[missing tool]"\n' +
+    '          GH_AW_WORKFLOW_NAME: "Ship discover"\n' +
+    '          GH_AW_WORKFLOW_SOURCE_URL: "${{ github.server_url }}/${{ github.repository }}/blob/${{ github.ref_name }}/.github/workflows/ship-discover.md"\n' +
+    '          GH_AW_ENGINE_ID: "copilot"\n' +
+    '          GH_AW_ENGINE_MODEL: "gpt-5.4"\n' +
+    '        with:\n' +
+    '          github-token: ${{ secrets.GH_AW_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}\n' +
+    '          script: |\n' +
+    "            const path = require('path');\n" +
+    "            const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');\n" +
+    "            const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));\n" +
+    '            setupGlobals(core, github, context, exec, io, getOctokit);\n' +
+    "            const { main } = require(path.join(actionsDir, 'missing_tool.cjs'));\n" +
+    '            await main();\n' +
+    '      - name: Record incomplete\n' +
+    '        id: report_incomplete\n' +
+    '        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0\n' +
+    '        env:\n' +
+    '          GH_AW_AGENT_OUTPUT: ${{ steps.setup-agent-output-env.outputs.GH_AW_AGENT_OUTPUT }}\n' +
+    '          GH_AW_REPORT_INCOMPLETE_CREATE_ISSUE: "false"\n' +
+    '          GH_AW_REPORT_INCOMPLETE_TITLE_PREFIX: "[incomplete]"\n' +
+    '          GH_AW_WORKFLOW_NAME: "Ship discover"\n' +
+    '          GH_AW_WORKFLOW_SOURCE_URL: "${{ github.server_url }}/${{ github.repository }}/blob/${{ github.ref_name }}/.github/workflows/ship-discover.md"\n' +
+    '          GH_AW_ENGINE_ID: "copilot"\n' +
+    '          GH_AW_ENGINE_MODEL: "gpt-5.4"\n' +
+    '        with:\n' +
+    '          github-token: ${{ secrets.GH_AW_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}\n' +
+    '          script: |\n' +
+    "            const path = require('path');\n" +
+    "            const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');\n" +
+    "            const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));\n" +
+    '            setupGlobals(core, github, context, exec, io, getOctokit);\n' +
+    "            const { main } = require(path.join(actionsDir, 'report_incomplete_handler.cjs'));\n" +
+    '            await main();\n' +
+    '      - name: Handle agent failure\n' +
+    '        id: handle_agent_failure\n' +
+    '        if: always()\n' +
+    '        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0\n' +
+    '        env:\n' +
+    '          GH_AW_AGENT_OUTPUT: ${{ steps.setup-agent-output-env.outputs.GH_AW_AGENT_OUTPUT }}\n' +
+    '          GH_AW_WORKFLOW_NAME: "Ship discover"\n' +
+    '          GH_AW_WORKFLOW_SOURCE_URL: "${{ github.server_url }}/${{ github.repository }}/blob/${{ github.ref_name }}/.github/workflows/ship-discover.md"\n' +
+    '          GH_AW_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions'... 10065 more characters
+
+      at TestContext.<anonymous> (file:///C:/Users/sschofield/repos/ghaw-ship/docs/reviews/2026-12-01-local-readonly/snapshot/tests/workflows.test.mjs:26:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.start (node:internal/test_runner/test:1177:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '  conclusion:\n    name: conclusion\n    needs:\n      - activation\n      - agent\n      - detection\n      - record_discovery\n      - safe_outputs\n    if: >\n      always() && (needs.agent.result != \'skipped\' || needs.activation.result == \'failure\' || needs.activation.outputs.lockdown_check_failed == \'true\' ||\n      needs.activation.outputs.oauth_token_check_failed == \'true\' || needs.activation.outputs.stale_lock_file_failed == \'true\' ||\n      needs.activation.outputs.secret_verification_result == \'failed\' || needs.activation.outputs.daily_ai_credits_exceeded == \'true\' ||\n      needs.activation.outputs.daily_ai_credits_guardrail_status == \'structural_error\' || needs.activation.outputs.daily_ai_credits_guardrail_status == \'transient_error\')\n    runs-on: ubuntu-slim\n    # Permissions for the conclusion job (workflow permissions default to none).\n    permissions:\n      actions: read # Read workflow runs and artifacts for workflow context.\n    concurrency:\n      group: "gh-aw-conclusion-ship-discover"\n      cancel-in-progress: false\n      queue: max\n    env:\n      GH_AW_JOB_DISPLAY_NAMES: "{\\"activation\\":\\"activation\\",\\"agent\\":\\"agent\\",\\"conclusion\\":\\"conclusion\\",\\"detection\\":\\"detection\\",\\"pre_activation\\":\\"pre_activation\\",\\"record_discovery\\":\\"record_discovery\\",\\"safe_outputs\\":\\"safe_outputs\\"}"\n      GH_AW_JOB_RESULTS: "{\\"activation\\":{\\"result\\":\\"${{ needs.activation.result }}\\"},\\"agent\\":{\\"result\\":\\"${{ needs.agent.result }}\\"},\\"detection\\":{\\"result\\":\\"${{ needs.detection.result }}\\"},\\"record_discovery\\":{\\"result\\":\\"${{ needs.record_discovery.result }}\\"},\\"safe_outputs\\":{\\"result\\":\\"${{ needs.safe_outputs.result }}\\"}}"\n      GH_AW_JOB_TIMING_ELIGIBLE: "{\\"activation\\":true,\\"agent\\":true,\\"conclusion\\":true,\\"detection\\":true,\\"pre_activation\\":true,\\"record_discovery\\":true,\\"safe_outputs\\":true}"\n      GH_AW_RUNTIME_FEATURES: ${{ vars.GH_AW_RUNTIME_FEATURES }}\n    outputs:\n      incomplete_count: ${{ steps.report_incomplete.outputs.incomplete_count }}\n      noop_comment_body: ${{ steps.noop.outputs.noop_comment_body }}\n      noop_message: ${{ steps.noop.outputs.noop_message }}\n      tools_reported: ${{ steps.missing_tool.outputs.tools_reported }}\n      total_count: ${{ steps.missing_tool.outputs.total_count }}\n    steps:\n      - name: Setup Scripts\n        id: setup\n        uses: github/gh-aw-actions/setup@53d0749e19424a918acd82b4d140264ce48f2f14 # v1.2.2\n        with:\n          destination: ${{ runner.temp }}/gh-aw/actions\n          job-name: ${{ github.job }}\n          trace-id: ${{ needs.activation.outputs.setup-trace-id }}\n          parent-span-id: ${{ needs.activation.outputs.setup-parent-span-id || needs.activation.outputs.setup-span-id }}\n        env:\n          GH_AW_SETUP_WORKFLOW_NAME: "Ship discover"\n          GH_AW_CURRENT_WORKFLOW_REF: ${{ github.repository }}/.github/workflows/ship-discover.lock.yml@${{ github.ref }}\n          GH_AW_INFO_VERSION: "1.0.103"\n          GH_AW_INFO_AWF_VERSION: "v0.29.11"\n          GH_AW_INFO_ENGINE_ID: "copilot"\n          GH_AW_SETUP_AW_CONTEXT: ${{ inputs.aw_context }}\n      - name: Download agent output artifact\n        id: download-agent-output\n        continue-on-error: true\n        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2\n        with:\n          pattern: "{${{ needs.activation.outputs.artifact_prefix }}agent,${{ needs.activation.outputs.artifact_prefix }}agent-output-fallback}"\n          merge-multiple: true\n          path: /tmp/gh-aw/\n      - name: Setup agent output environment variable\n        id: setup-agent-output-env\n        if: steps.download-agent-output.outcome == \'success\'\n        run: |\n          mkdir -p /tmp/gh-aw/\n          find "/tmp/gh-aw/" -type f -print\n          if [ -f "/tmp/gh-aw/agent_output.json" ]; then\n            echo "GH_AW_AGENT_OUTPUT=/tmp/gh-aw/agent_output.json" >> "$GITHUB_OUTPUT"\n          fi\n      - name: Download workflow metadata\n        if: always()\n        continue-on-error: true\n        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2\n        with:\n          name: ${{ needs.activation.outputs.artifact_prefix }}info\n          path: /tmp/gh-aw/\n      - name: Restore runtime model metadata\n        if: always()\n        run: |\n          if [ -f /tmp/gh-aw/runtime/aw_info.json ]; then cp /tmp/gh-aw/runtime/aw_info.json /tmp/gh-aw/aw_info.json; fi\n      - name: Warn if threat detection produced no verdict\n        if: always() && needs.detection.result != \'skipped\' && (needs.detection.outputs.detection_reason == \'agent_failure\' || needs.detection.outputs.detection_reason == \'parse_error\' || needs.detection.outputs.detection_conclusion == \'\')\n        run: echo "::warning::Threat detection produced no security verdict. Review the detection job logs before trusting the agent outputs."\n      - name: Download detection artifact\n        id: download-detection-artifact\n        continue-on-error: true\n        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2\n        with:\n          name: ${{ needs.activation.outputs.artifact_prefix }}detection\n          path: /tmp/gh-aw/threat-detection/\n      - name: Download Safe Outputs Items Manifest\n        id: download-safe-outputs-manifest\n        if: always()\n        continue-on-error: true\n        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2\n        with:\n          pattern: ${{ needs.activation.outputs.artifact_prefix }}safe-outputs-items\n          merge-multiple: true\n          path: /tmp/gh-aw/\n      - name: Process no-op messages\n        id: noop\n        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0\n        env:\n          GH_AW_AGENT_OUTPUT: ${{ steps.setup-agent-output-env.outputs.GH_AW_AGENT_OUTPUT }}\n          GH_AW_NOOP_MAX: "2"\n          GH_AW_WORKFLOW_NAME: "Ship discover"\n          GH_AW_WORKFLOW_SOURCE_URL: "${{ github.server_url }}/${{ github.repository }}/blob/${{ github.ref_name }}/.github/workflows/ship-discover.md"\n          GH_AW_ENGINE_ID: "copilot"\n          GH_AW_ENGINE_MODEL: "gpt-5.4"\n          GH_AW_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}\n          GH_AW_AGENT_CONCLUSION: ${{ needs.agent.result }}\n          GH_AW_NOOP_REPORT_AS_ISSUE: "false"\n          GH_AW_AIC: ${{ needs.agent.outputs.aic }}\n          GH_AW_THREAT_DETECTION_AIC: ${{ needs.detection.outputs.aic }}\n          GH_AW_AMBIENT_CONTEXT: ${{ needs.agent.outputs.ambient_context }}\n          GH_AW_WORKFLOW_ID: "ship-discover"\n        with:\n          github-token: ${{ secrets.GH_AW_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}\n          script: |\n            const path = require(\'path\');\n            const actionsDir = path.join(process.env.RUNNER_TEMP, \'gh-aw\', \'actions\');\n            const { setupGlobals } = require(path.join(actionsDir, \'setup_globals.cjs\'));\n            setupGlobals(core, github, context, exec, io, getOctokit);\n            const { main } = require(path.join(actionsDir, \'handle_noop_message.cjs\'));\n            await main();\n      - name: Record missing tool\n        id: missing_tool\n        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0\n        env:\n          GH_AW_AGENT_OUTPUT: ${{ steps.setup-agent-output-env.outputs.GH_AW_AGENT_OUTPUT }}\n          GH_AW_MISSING_TOOL_CREATE_ISSUE: "false"\n          GH_AW_MISSING_TOOL_TITLE_PREFIX: "[missing tool]"\n          GH_AW_WORKFLOW_NAME: "Ship discover"\n          GH_AW_WORKFLOW_SOURCE_URL: "${{ github.server_url }}/${{ github.repository }}/blob/${{ github.ref_name }}/.github/workflows/ship-discover.md"\n          GH_AW_ENGINE_ID: "copilot"\n          GH_AW_ENGINE_MODEL: "gpt-5.4"\n        with:\n          github-token: ${{ secrets.GH_AW_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}\n          script: |\n            const path = require(\'path\');\n            const actionsDir = path.join(process.env.RUNNER_TEMP, \'gh-aw\', \'actions\');\n            const { setupGlobals } = require(path.join(actionsDir, \'setup_globals.cjs\'));\n            setupGlobals(core, github, context, exec, io, getOctokit);\n            const { main } = require(path.join(actionsDir, \'missing_tool.cjs\'));\n            await main();\n      - name: Record incomplete\n        id: report_incomplete\n        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0\n        env:\n          GH_AW_AGENT_OUTPUT: ${{ steps.setup-agent-output-env.outputs.GH_AW_AGENT_OUTPUT }}\n          GH_AW_REPORT_INCOMPLETE_CREATE_ISSUE: "false"\n          GH_AW_REPORT_INCOMPLETE_TITLE_PREFIX: "[incomplete]"\n          GH_AW_WORKFLOW_NAME: "Ship discover"\n          GH_AW_WORKFLOW_SOURCE_URL: "${{ github.server_url }}/${{ github.repository }}/blob/${{ github.ref_name }}/.github/workflows/ship-discover.md"\n          GH_AW_ENGINE_ID: "copilot"\n          GH_AW_ENGINE_MODEL: "gpt-5.4"\n        with:\n          github-token: ${{ secrets.GH_AW_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}\n          script: |\n            const path = require(\'path\');\n            const actionsDir = path.join(process.env.RUNNER_TEMP, \'gh-aw\', \'actions\');\n            const { setupGlobals } = require(path.join(actionsDir, \'setup_globals.cjs\'));\n            setupGlobals(core, github, context, exec, io, getOctokit);\n            const { main } = require(path.join(actionsDir, \'report_incomplete_handler.cjs\'));\n            await main();\n      - name: Handle agent failure\n        id: handle_agent_failure\n        if: always()\n        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0\n        env:\n          GH_AW_AGENT_OUTPUT: ${{ steps.setup-agent-output-env.outputs.GH_AW_AGENT_OUTPUT }}\n          GH_AW_WORKFLOW_NAME: "Ship discover"\n          GH_AW_WORKFLOW_SOURCE_URL: "${{ github.server_url }}/${{ github.repository }}/blob/${{ github.ref_name }}/.github/workflows/ship-discover.md"\n          GH_AW_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions'... 10065 more characters,
+    expected: /: write/,
+    operator: 'doesNotMatch',
+    diff: 'simple'
+  }

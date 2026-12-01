@@ -1,0 +1,133 @@
+name: Ship control
+on:
+  issue_comment:
+    types: [created]
+  workflow_run:
+    # Add approved CI workflow names here AND in the trusted configuration.
+    workflows: [Ship events]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: Existing PR number
+        required: true
+        type: string
+      action:
+        description: Authenticated developer request
+        type: choice
+        options: [review, repair, stop, resume]
+        default: review
+      depth:
+        description: Review depth
+        type: choice
+        options: [quick, standard, deep]
+        default: standard
+      generation:
+        description: Current acknowledged stop generation, for resume only
+        type: string
+        default: "-1"
+permissions: {}
+jobs:
+  prepare:
+    if: github.event_name != 'issue_comment' || (github.event.issue.pull_request && startsWith(github.event.comment.body, '/ghaw-ship '))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: read
+      pull-requests: read
+      issues: read
+      checks: read
+    outputs:
+      run: ${{ steps.admit.outputs.run }}
+      repair: ${{ steps.admit.outputs.repair }}
+      deep: ${{ steps.admit.outputs.deep }}
+      minutes: ${{ steps.admit.outputs.minutes }}
+      turns: ${{ steps.admit.outputs.turns }}
+      credits: ${{ steps.admit.outputs.credits }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: scripts/ghaw-ship
+      - name: Admit from trusted policy, current evidence, and durable state
+        id: admit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GHAW_SHIP_ENABLED: ${{ vars.GHAW_SHIP_ENABLED }}
+          GHAW_SHIP_ENFORCEMENT: ${{ vars.GHAW_SHIP_ENFORCEMENT }}
+        run: node scripts/ghaw-ship/controller.mjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: steps.admit.outputs.run == 'true'
+        with:
+          name: ship-context
+          path: ship-data/request.json
+          if-no-files-found: error
+          retention-days: 14
+  discover:
+    needs: prepare
+    if: needs.prepare.outputs.run == 'true' && needs.prepare.outputs.repair == 'false'
+    uses: ./.github/workflows/ship-discover.lock.yml
+    permissions:
+      contents: read
+      actions: read
+      pull-requests: read
+      issues: read
+    with:
+      minutes: ${{ fromJSON(needs.prepare.outputs.minutes) }}
+      turns: ${{ fromJSON(needs.prepare.outputs.turns) }}
+      credits: ${{ fromJSON(needs.prepare.outputs.credits) }}
+      pass: primary
+    secrets:
+      COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
+  specialist:
+    needs: [prepare, discover]
+    if: needs.prepare.outputs.deep == 'true' && needs.discover.result == 'success'
+    uses: ./.github/workflows/ship-discover.lock.yml
+    permissions:
+      contents: read
+      actions: read
+      pull-requests: read
+      issues: read
+    with:
+      minutes: ${{ fromJSON(needs.prepare.outputs.minutes) }}
+      turns: ${{ fromJSON(needs.prepare.outputs.turns) }}
+      credits: ${{ fromJSON(needs.prepare.outputs.credits) }}
+      pass: specialist
+    secrets:
+      COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
+  validate:
+    needs: [prepare, discover, specialist]
+    if: always() && needs.discover.result == 'success' && (needs.specialist.result == 'success' || needs.specialist.result == 'skipped') && (needs.prepare.outputs.deep != 'true' || needs.specialist.result == 'success')
+    uses: ./.github/workflows/ship-validate.lock.yml
+    permissions:
+      contents: write
+      actions: read
+      issues: read
+      pull-requests: write
+      checks: write
+    with:
+      minutes: ${{ fromJSON(needs.prepare.outputs.minutes) }}
+      turns: ${{ fromJSON(needs.prepare.outputs.turns) }}
+      credits: ${{ fromJSON(needs.prepare.outputs.credits) }}
+    secrets:
+      COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
+      SHIP_APPROVER_APP_PRIVATE_KEY: ${{ secrets.SHIP_APPROVER_APP_PRIVATE_KEY }}
+  steward:
+    needs: prepare
+    if: needs.prepare.outputs.run == 'true' && needs.prepare.outputs.repair == 'true'
+    uses: ./.github/workflows/ship-steward.lock.yml
+    permissions:
+      contents: write
+      actions: read
+      issues: read
+      pull-requests: read
+      checks: read
+    with:
+      minutes: ${{ fromJSON(needs.prepare.outputs.minutes) }}
+      turns: ${{ fromJSON(needs.prepare.outputs.turns) }}
+      credits: ${{ fromJSON(needs.prepare.outputs.credits) }}
+    secrets:
+      COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
+      SHIP_REPAIR_APP_PRIVATE_KEY: ${{ secrets.SHIP_REPAIR_APP_PRIVATE_KEY }}

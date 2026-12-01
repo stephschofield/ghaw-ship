@@ -1,0 +1,46 @@
+✔ repository budget is shared across PRs and duplicate events reserve nothing twice (9.3889ms)
+✔ automatic forks, disabled activation, and unenrolled repairs never invoke a model (6.2699ms)
+✔ a follow-up head is reviewed instead of repeatedly repairing already-consumed feedback (2.7182ms)
+✔ edited and unauthorized comments cannot act as commands (4.0901ms)
+✔ publication sees a stop arriving after claim and sends no mutation (3.5989ms)
+✔ network ambiguity keeps publication locked rather than retrying the mutation (2.1264ms)
+✔ mode observe arriving after claim revokes a pending enforced write (2.2453ms)
+✔ out-of-order CI and recursive workflow events are rejected using live run data (1.9083ms)
+✔ checked-in configuration is inert and valid (8.2338ms)
+✔ commands are exact, bounded, and do not accept prose authority (0.8181ms)
+✔ authorization comes from current permissions, not claimed affiliation (2.1002ms)
+✔ evidence bindings reject changes in head, base, policy, config, and repository (1.1895ms)
+✔ clean complete review is eligible; observe remains an observation (4.915ms)
+✔ unknown, stale, failed and absent evidence fails closed (19.3664ms)
+✔ policy changes, forks, ownership, failed checks and validated findings need a human (13.814ms)
+✔ stop is sticky, old resume cannot undo it, duplicates and out-of-order commands do not change state (2.2254ms)
+✔ reservations are idempotent and budgets do not reset on bot heads (2.7874ms)
+✔ a publisher is exclusive and unknown in-flight outcomes require reconciliation (1.0872ms)
+✔ repair proposals are content, never executable instructions or unrestricted paths (10.1735ms)
+✔ HTTP errors never echo credentials or untrusted server content (36.0678ms)
+✔ pagination does not silently truncate evidence (1.7191ms)
+✔ state writes use compare-and-swap and never initialize missing state implicitly (1.0983ms)
+✔ ambiguous state write is not blindly retried (0.5391ms)
+✔ unrelated ref movement does not authorize retrying an ambiguous mutation (0.7687ms)
+✔ known credential shapes are removed from external feedback (0.4415ms)
+✔ GitHub APPROVED alone does not prove a required HUMAN review (0.9155ms)
+✔ observe publication sends COMMENT and neutral check, never APPROVE (92.9469ms)
+✔ staged mode produces a decision but no review or check writes (29.135ms)
+✔ enforcement requires its independent gate and records the exact head (32.1996ms)
+✔ approval uses a separate identity and never bypasses author identity checks (29.482ms)
+✔ approval is blocked without stale-review dismissal even when GitHub otherwise reports eligibility (26.5758ms)
+✔ a similarly named check from another App does not authorize approval (19.3544ms)
+✔ self-approval and changed heads produce no mutation (25.669ms)
+✔ all generated agent jobs remain read-only and do not receive mutation credentials (9.1855ms)
+✔ repair verification is separate and publication depends on it (3.2532ms)
+✔ reusable workflow callers grant every generated job permission without granting the agent writes (10.6514ms)
+✔ event bridge executes no head code, uses no secrets, and carries no trusted artifacts (1.0494ms)
+✔ developer entrypoint is preview-only unless dispatch is explicitly requested (0.9092ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 38
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 558.2578

@@ -1,0 +1,58 @@
+{
+  "kind": "reproductions-of-defects-not-success-tests",
+  "results": [
+    {
+      "probe": "mode-change-before-claim",
+      "observed": {
+        "writes": 1,
+        "mode": "observe",
+        "requestGeneration": 0,
+        "stateGeneration": 1
+      },
+      "unsafeBehaviorReproduced": true
+    },
+    {
+      "probe": "policy-check-self-dependency",
+      "cases": [
+        {
+          "priorPolicyCheck": "absent",
+          "outcome": "human_review_required"
+        },
+        {
+          "priorPolicyCheck": "failure",
+          "outcome": "human_review_required"
+        },
+        {
+          "priorPolicyCheck": "success",
+          "outcome": "eligible"
+        }
+      ],
+      "unsafeBehaviorReproduced": true
+    },
+    {
+      "probe": "aggregate-approval-without-human-or-freshness-proof",
+      "evidence": {
+        "rulesKnown": true,
+        "humanRequirementsSatisfied": true,
+        "requiresSignatures": false,
+        "requiresLinearHistory": false
+      },
+      "unsafeBehaviorReproduced": true
+    },
+    {
+      "probe": "nested-control-file-repair",
+      "path": "docs/AGENTS.md",
+      "controlsChanged": true,
+      "accepted": true,
+      "unsafeBehaviorReproduced": true
+    },
+    {
+      "probe": "negative-threat-verdict",
+      "observed": {
+        "conclusion": "failure",
+        "capturedComplete": true
+      },
+      "unsafeBehaviorReproduced": true
+    }
+  ]
+}

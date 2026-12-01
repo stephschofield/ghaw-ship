@@ -1,0 +1,17 @@
+name: Ship events
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, labeled, unlabeled]
+  pull_request_review:
+    types: [submitted, dismissed]
+  pull_request_review_comment:
+    types: [created]
+permissions: {}
+jobs:
+  notify:
+    if: vars.GHAW_SHIP_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - name: Signal reconciliation without executing PR code or passing artifacts
+        run: echo 'The default-branch controller will re-fetch authoritative PR data.'

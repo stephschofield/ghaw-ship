@@ -1,0 +1,130 @@
+[
+  {
+    "path": ".github/aw/actions-lock.json",
+    "sha256": "5B1413C22F5042B971C3A2931090062691ABC9B2C9A63977D986A85DE1EE30B9"
+  },
+  {
+    "path": ".github/ghaw-ship/config.json",
+    "sha256": "E2C189685B70BE8F8E270CC1331C2A5A3DD39C68AAB6C34B8A8AC3066EAB32E7"
+  },
+  {
+    "path": ".github/ghaw-ship/policy.json",
+    "sha256": "058090733251FEDDB1BACEA36F374A3244B7F7E914F932A8738EBD441E462995"
+  },
+  {
+    "path": ".github/ghaw-ship/state-template.json",
+    "sha256": "7BA7BD627DA129DD1FB304075A6E7D3C7317E53EED8832BD6AE9B7CFC654FA25"
+  },
+  {
+    "path": ".github/workflows/shared/ship-agent.md",
+    "sha256": "E145B6DD3B47858CB4099499019399793464FD99601BE9C41B501E9D487532A0"
+  },
+  {
+    "path": ".github/workflows/ship-control.yml",
+    "sha256": "EFCA5B102F0422A01FA47FF1D2EA7B1E9894D9E88E8720EA26FA2811E0D32FDF"
+  },
+  {
+    "path": ".github/workflows/ship-discover.lock.yml",
+    "sha256": "D1EF5C0499A22624D9BBAB6C746BB17E943D3415058FE99576B07FBAAB750E21"
+  },
+  {
+    "path": ".github/workflows/ship-discover.md",
+    "sha256": "5473A5DA13029A823C93DA61BE6E617AEB0579216EB33FE553B7DB2686E8C8D9"
+  },
+  {
+    "path": ".github/workflows/ship-events.yml",
+    "sha256": "3C0986E5671C270201F6D1913F634BB6C665B084733418E0DE47AD82BAB1D4D0"
+  },
+  {
+    "path": ".github/workflows/ship-steward.lock.yml",
+    "sha256": "00E587A222545CF178DC2F3FD18CF7EA5256415E5DCE842A9EE8CB8944060DEB"
+  },
+  {
+    "path": ".github/workflows/ship-steward.md",
+    "sha256": "82DA067D9E59C860A732A6EF4C2A72906DB2792694A6B1121170472414BB5D89"
+  },
+  {
+    "path": ".github/workflows/ship-validate.lock.yml",
+    "sha256": "D634B1EE228204452E2A8330D3CAC8DD208A254CF8C971CBEEF7FF85B477EFCD"
+  },
+  {
+    "path": ".github/workflows/ship-validate.md",
+    "sha256": "5FCD5D49E040F2D9B2118409719483D7562A75612463785884F746DC29395F4D"
+  },
+  {
+    "path": "README.md",
+    "sha256": "2771B291D7BF2F882A2302E442F8A360CD030140159405462F504915C11D7BEF"
+  },
+  {
+    "path": "docs/architecture.md",
+    "sha256": "285512E1F16588805FA08E6948CE1E47957A8022D733ED6BCA274545451AFEB5"
+  },
+  {
+    "path": "docs/operations.md",
+    "sha256": "4A04ECEB57E32974CF664A518A01ADCE7A42F200C6B3F27A8381E7D80B4E88A7"
+  },
+  {
+    "path": "scripts/ghaw-ship/controller.mjs",
+    "sha256": "9471BEBF837AD0F8C0D340B97B64837036B61AF6540EF283D34B257C76E918F2"
+  },
+  {
+    "path": "scripts/ghaw-ship/core.mjs",
+    "sha256": "FFFDE018A42497D8D28E94D82EFBEEA7F2E7E85CF806D88A91335BEF0BA43BBD"
+  },
+  {
+    "path": "scripts/ghaw-ship/github.mjs",
+    "sha256": "321F0FB557A9C9BEC15B4983E166177E5B8202AE5D47485FE4D3A4ABDBA92D91"
+  },
+  {
+    "path": "scripts/ghaw-ship/io.mjs",
+    "sha256": "5CD986E607ACCD4F5A6F0218AD5EC96189F6814EFF07EDA92F399CBC8BCFC2E1"
+  },
+  {
+    "path": "scripts/ghaw-ship/publisher.mjs",
+    "sha256": "E2E1091F5971923A9FB207CFA344274AA123080F762291FEB734A1000A84C454"
+  },
+  {
+    "path": "scripts/ghaw-ship/repair.mjs",
+    "sha256": "44D13873A0332075804C1709F8A93892434BFB1195B77D57AC94A9819B8A38ED"
+  },
+  {
+    "path": "scripts/ghaw-ship/ship.mjs",
+    "sha256": "910F771FD3A75F80C196AA534362F35548121D95BB31B7DF5261A549338C7D13"
+  },
+  {
+    "path": "scripts/ghaw-ship/worker.mjs",
+    "sha256": "A58561C14CBA2A3DACF603017AA9D626BA23F395EAD3CE3DB790C5B5C716A9A8"
+  },
+  {
+    "path": "tests/.gitignore",
+    "sha256": "09746FB459986A4D4B212D0E2F7609C38C0CFE4F458649522CD423B5ADA2D97A"
+  },
+  {
+    "path": "tests/container.test.mjs",
+    "sha256": "FE10697E787B3331CE3D01DEF023918F7C90FC961C5EE96246948C2690781D19"
+  },
+  {
+    "path": "tests/controller.test.mjs",
+    "sha256": "384B86621B7C205286D648F57A788EF3279462001586E96D4862E8E584CB3B3D"
+  },
+  {
+    "path": "tests/core.test.mjs",
+    "sha256": "CDF66A68C079FE253ED43E525F3186A7D05023F5ED9698F3DF80AC86D2B5F01C"
+  },
+  {
+    "path": "tests/github.test.mjs",
+    "sha256": "3B6023D1FDDABA53A29C4DD26FDB70FD0E04E04157F906607668DB5948C165D1"
+  },
+  {
+    "path": "tests/publication.test.mjs",
+    "sha256": "34A3DF3391A023DE92E83F96E1833743847D4BFE5AAB29CBC932B6CC6DE94EF1"
+  },
+  {
+    "path": "tests/repair.test.mjs",
+    "sha256": "1C0ADC05F091A36B6FBBCB2E1DF7E7D3C4CC3F1C941DE77A324D5C0B9C966F32"
+  },
+  {
+    "path": "tests/workflows.test.mjs",
+    "sha256": "67BB18C787B090A2A7C81E7F5B10246D12FFC024913AD3B104027C629B37F18E"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "status": "failed",
+  "reason": "The full CE multi-agent pipeline could not run because no native subagent launcher is available.",
+  "supplemental_review": {
+    "status": "complete",
+    "verdict": "Not ready",
+    "report_path": "C:\\Users\\sschofield\\repos\\ghaw-ship\\docs\\reviews\\2026-12-01-local-readonly\\report.md",
+    "findings": {
+      "P1": 3,
+      "P2": 3
+    },
+    "coverage": "Updated helpers, policy, workflow sources, targeted generated-lock paths, tests and approved design; 38 scoped tests passed.",
+    "resolved": "Human counting, stale-approval gates, self-dependency and generated permission ceilings rechecked.",
+    "cleanup": "Snapshots archived and hash-verified; expanded snapshots removed; default discovery contains only the seven real test modules.",
+    "limitations": [
+      "Single-context review; no independent agents.",
+      "No compile rerun, repair-fixture commits, Docker or live GitHub/Actions/model execution."
+    ]
+  }
+}

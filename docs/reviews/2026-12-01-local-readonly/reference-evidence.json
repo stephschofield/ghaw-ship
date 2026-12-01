@@ -1,0 +1,19 @@
+[
+  {
+    "id": "artifact-permissions",
+    "url": "https://raw.githubusercontent.com/actions/upload-artifact/ea165f8d65b6e75b540449e92b4886f43607fa02/README.md",
+    "excerpts": [
+      "File permissions are not maintained during artifact upload. All directories will have `755` and all files will have `644`."
+    ]
+  },
+  {
+    "id": "opinionated-reviews",
+    "url": "https://raw.githubusercontent.com/octokit/graphql-schema/master/schema.graphql",
+    "excerpt": "A list of latest reviews per user associated with the pull request."
+  },
+  {
+    "id": "threat-verdict",
+    "url": "https://github.github.com/gh-aw/reference/threat-detection/",
+    "excerpts": []
+  }
+]

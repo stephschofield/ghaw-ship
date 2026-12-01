@@ -1,0 +1,12 @@
+COMMAND: gh aw compile ship-discover --no-check-update
+✓ .github\workflows\ship-discover.md (154.5 KB)
+✓ Compiled 1 workflow: 1 succeeded, 0 warnings
+EXIT: 0
+COMMAND: gh aw compile ship-validate --no-check-update
+✓ .github\workflows\ship-validate.md (158.0 KB)
+✓ Compiled 1 workflow: 1 succeeded, 0 warnings
+EXIT: 0
+COMMAND: gh aw compile ship-steward --no-check-update
+✓ .github\workflows\ship-steward.md (169.1 KB)
+✓ Compiled 1 workflow: 1 succeeded, 0 warnings
+EXIT: 0

@@ -1,0 +1,122 @@
+[
+  {
+    "#": 1,
+    "severity": "P1",
+    "title": "Write claims adopt a revoked request's new generation",
+    "file": "C:\\Users\\sschofield\\repos\\ghaw-ship\\scripts\\ghaw-ship\\core.mjs",
+    "line": 195,
+    "end_line": 206,
+    "confidence": 100,
+    "owner": "downstream-resolver",
+    "autofix_class": "manual",
+    "requires_verification": true,
+    "pre_existing": false,
+    "reviewers": [
+      "supplemental-direct-review"
+    ],
+    "independent_reviewers": [],
+    "suggested_fix": "Validate request generation and admission atomically inside the claim reducer.",
+    "evidence_report": "C:\\Users\\sschofield\\repos\\ghaw-ship\\docs\\reviews\\2026-12-01-local-readonly\\report.md",
+    "report_finding_number": 1
+  },
+  {
+    "#": 2,
+    "severity": "P1",
+    "title": "Custom output jobs ignore negative or missing threat verdicts",
+    "file": "C:\\Users\\sschofield\\repos\\ghaw-ship\\scripts\\ghaw-ship\\worker.mjs",
+    "line": 47,
+    "end_line": 58,
+    "confidence": 75,
+    "owner": "downstream-resolver",
+    "autofix_class": "manual",
+    "requires_verification": true,
+    "pre_existing": false,
+    "reviewers": [
+      "supplemental-direct-review"
+    ],
+    "independent_reviewers": [],
+    "suggested_fix": "Require affirmative detection evidence at deterministic output and write boundaries.",
+    "evidence_report": "C:\\Users\\sschofield\\repos\\ghaw-ship\\docs\\reviews\\2026-12-01-local-readonly\\report.md",
+    "report_finding_number": 2
+  },
+  {
+    "#": 3,
+    "severity": "P1",
+    "title": "Nested instruction files remain eligible for automatic repair",
+    "file": "C:\\Users\\sschofield\\repos\\ghaw-ship\\scripts\\ghaw-ship\\core.mjs",
+    "line": 231,
+    "end_line": 238,
+    "confidence": 100,
+    "owner": "downstream-resolver",
+    "autofix_class": "manual",
+    "requires_verification": true,
+    "pre_existing": false,
+    "reviewers": [
+      "supplemental-direct-review"
+    ],
+    "independent_reviewers": [],
+    "suggested_fix": "Use a shared depth-independent control-file predicate when validating repair paths.",
+    "evidence_report": "C:\\Users\\sschofield\\repos\\ghaw-ship\\docs\\reviews\\2026-12-01-local-readonly\\report.md",
+    "report_finding_number": 3
+  },
+  {
+    "#": 4,
+    "severity": "P2",
+    "title": "Comment-only reviews erase effective human approvals",
+    "file": "C:\\Users\\sschofield\\repos\\ghaw-ship\\scripts\\ghaw-ship\\github.mjs",
+    "line": 104,
+    "end_line": 112,
+    "confidence": 75,
+    "owner": "downstream-resolver",
+    "autofix_class": "manual",
+    "requires_verification": true,
+    "pre_existing": false,
+    "reviewers": [
+      "supplemental-direct-review"
+    ],
+    "independent_reviewers": [],
+    "suggested_fix": "Select the latest effective review opinion while preserving dismissal and change-request semantics.",
+    "evidence_report": "C:\\Users\\sschofield\\repos\\ghaw-ship\\docs\\reviews\\2026-12-01-local-readonly\\report.md",
+    "report_finding_number": 4
+  },
+  {
+    "#": 5,
+    "severity": "P2",
+    "title": "Observation receipts suppress later enforcement publication",
+    "file": "C:\\Users\\sschofield\\repos\\ghaw-ship\\scripts\\ghaw-ship\\publisher.mjs",
+    "line": 72,
+    "end_line": 73,
+    "confidence": 100,
+    "owner": "downstream-resolver",
+    "autofix_class": "manual",
+    "requires_verification": true,
+    "pre_existing": false,
+    "reviewers": [
+      "supplemental-direct-review"
+    ],
+    "independent_reviewers": [],
+    "suggested_fix": "Deduplicate concrete publication effects, including enforcement/check identity.",
+    "evidence_report": "C:\\Users\\sschofield\\repos\\ghaw-ship\\docs\\reviews\\2026-12-01-local-readonly\\report.md",
+    "report_finding_number": 5
+  },
+  {
+    "#": 6,
+    "severity": "P2",
+    "title": "Repair artifact transport loses executable modes before testing",
+    "file": "C:\\Users\\sschofield\\repos\\ghaw-ship\\scripts\\ghaw-ship\\repair.mjs",
+    "line": 128,
+    "end_line": 147,
+    "confidence": 100,
+    "owner": "downstream-resolver",
+    "autofix_class": "manual",
+    "requires_verification": true,
+    "pre_existing": false,
+    "reviewers": [
+      "supplemental-direct-review"
+    ],
+    "independent_reviewers": [],
+    "suggested_fix": "Preserve or restore and verify candidate file modes before executing tests.",
+    "evidence_report": "C:\\Users\\sschofield\\repos\\ghaw-ship\\docs\\reviews\\2026-12-01-local-readonly\\report.md",
+    "report_finding_number": 6
+  }
+]

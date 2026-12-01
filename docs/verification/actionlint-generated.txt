@@ -1,0 +1,108 @@
+.github\workflows\ship-discover.lock.yml:100:3: unexpected key "queue" for "concurrency" section. expected one of "cancel-in-progress", "group" [syntax-check]
+    |
+100 |   queue: max
+    |   ^~~~~~
+.github\workflows\ship-discover.lock.yml:175:40: property "workflow_repository" is not defined in object type {check_run_id: number; container: {id: string; network: string}; services: {string => {id: string; network: string; ports: {string => string}}}; status: string} [expression]
+    |
+175 |           JOB_WORKFLOW_REPOSITORY: ${{ job.workflow_repository }}
+    |                                        ^~~~~~~~~~~~~~~~~~~~~~~
+.github\workflows\ship-discover.lock.yml:176:33: property "workflow_sha" is not defined in object type {check_run_id: number; container: {id: string; network: string}; services: {string => {id: string; network: string; ports: {string => string}}}; status: string} [expression]
+    |
+176 |           JOB_WORKFLOW_SHA: ${{ job.workflow_sha }}
+    |                                 ^~~~~~~~~~~~~~~~
+.github\workflows\ship-discover.lock.yml:177:33: property "workflow_ref" is not defined in object type {check_run_id: number; container: {id: string; network: string}; services: {string => {id: string; network: string; ports: {string => string}}}; status: string} [expression]
+    |
+177 |           JOB_WORKFLOW_REF: ${{ job.workflow_ref }}
+    |                                 ^~~~~~~~~~~~~~~~
+.github\workflows\ship-discover.lock.yml:178:39: property "workflow_file_path" is not defined in object type {check_run_id: number; container: {id: string; network: string}; services: {string => {id: string; network: string; ports: {string => string}}}; status: string} [expression]
+    |
+178 |           JOB_WORKFLOW_FILE_PATH: ${{ job.workflow_file_path }}
+    |                                       ^~~~~~~~~~~~~~~~~~~~~~
+.github\workflows\ship-discover.lock.yml:202:39: property "workflow_ref" is not defined in object type {check_run_id: number; container: {id: string; network: string}; services: {string => {id: string; network: string; ports: {string => string}}}; status: string} [expression]
+    |
+202 |           GH_AW_INFO_WORKFLOW_ID: ${{ job.workflow_ref }}
+    |                                       ^~~~~~~~~~~~~~~~
+.github\workflows\ship-discover.lock.yml:203:40: property "workflow_sha" is not defined in object type {check_run_id: number; container: {id: string; network: string}; services: {string => {id: string; network: string; ports: {string => string}}}; status: string} [expression]
+    |
+203 |           GH_AW_INFO_WORKFLOW_SHA: ${{ job.workflow_sha }}
+    |                                        ^~~~~~~~~~~~~~~~
+.github\workflows\ship-discover.lock.yml:606:5: unexpected key "cache-mode" for "job" section. expected one of "concurrency", "container", "continue-on-error", "defaults", "env", "environment", "if", "name", "needs", "outputs", "permissions", "runs-on", "secrets", "services", "snapshot", "steps", "strategy", "timeout-minutes", "uses", "with" [syntax-check]
+    |
+606 |     cache-mode: read
+    |     ^~~~~~~~~~~
+.github\workflows\ship-discover.lock.yml:1461:7: unexpected key "queue" for "concurrency" section. expected one of "cancel-in-progress", "group" [syntax-check]
+     |
+1461 |       queue: max
+     |       ^~~~~~
+.github\workflows\ship-steward.lock.yml:101:3: unexpected key "queue" for "concurrency" section. expected one of "cancel-in-progress", "group" [syntax-check]
+    |
+101 |   queue: max
+    |   ^~~~~~
+.github\workflows\ship-steward.lock.yml:176:40: property "workflow_repository" is not defined in object type {check_run_id: number; container: {id: string; network: string}; services: {string => {id: string; network: string; ports: {string => string}}}; status: string} [expression]
+    |
+176 |           JOB_WORKFLOW_REPOSITORY: ${{ job.workflow_repository }}
+    |                                        ^~~~~~~~~~~~~~~~~~~~~~~
+.github\workflows\ship-steward.lock.yml:177:33: property "workflow_sha" is not defined in object type {check_run_id: number; container: {id: string; network: string}; services: {string => {id: string; network: string; ports: {string => string}}}; status: string} [expression]
+    |
+177 |           JOB_WORKFLOW_SHA: ${{ job.workflow_sha }}
+    |                                 ^~~~~~~~~~~~~~~~
+.github\workflows\ship-steward.lock.yml:178:33: property "workflow_ref" is not defined in object type {check_run_id: number; container: {id: string; network: string}; services: {string => {id: string; network: string; ports: {string => string}}}; status: string} [expression]
+    |
+178 |           JOB_WORKFLOW_REF: ${{ job.workflow_ref }}
+    |                                 ^~~~~~~~~~~~~~~~
+.github\workflows\ship-steward.lock.yml:179:39: property "workflow_file_path" is not defined in object type {check_run_id: number; container: {id: string; network: string}; services: {string => {id: string; network: string; ports: {string => string}}}; status: string} [expression]
+    |
+179 |           JOB_WORKFLOW_FILE_PATH: ${{ job.workflow_file_path }}
+    |                                       ^~~~~~~~~~~~~~~~~~~~~~
+.github\workflows\ship-steward.lock.yml:203:39: property "workflow_ref" is not defined in object type {check_run_id: number; container: {id: string; network: string}; services: {string => {id: string; network: string; ports: {string => string}}}; status: string} [expression]
+    |
+203 |           GH_AW_INFO_WORKFLOW_ID: ${{ job.workflow_ref }}
+    |                                       ^~~~~~~~~~~~~~~~
+.github\workflows\ship-steward.lock.yml:204:40: property "workflow_sha" is not defined in object type {check_run_id: number; container: {id: string; network: string}; services: {string => {id: string; network: string; ports: {string => string}}}; status: string} [expression]
+    |
+204 |           GH_AW_INFO_WORKFLOW_SHA: ${{ job.workflow_sha }}
+    |                                        ^~~~~~~~~~~~~~~~
+.github\workflows\ship-steward.lock.yml:603:5: unexpected key "cache-mode" for "job" section. expected one of "concurrency", "container", "continue-on-error", "defaults", "env", "environment", "if", "name", "needs", "outputs", "permissions", "runs-on", "secrets", "services", "snapshot", "steps", "strategy", "timeout-minutes", "uses", "with" [syntax-check]
+    |
+603 |     cache-mode: read
+    |     ^~~~~~~~~~~
+.github\workflows\ship-steward.lock.yml:1500:7: unexpected key "queue" for "concurrency" section. expected one of "cancel-in-progress", "group" [syntax-check]
+     |
+1500 |       queue: max
+     |       ^~~~~~
+.github\workflows\ship-validate.lock.yml:101:3: unexpected key "queue" for "concurrency" section. expected one of "cancel-in-progress", "group" [syntax-check]
+    |
+101 |   queue: max
+    |   ^~~~~~
+.github\workflows\ship-validate.lock.yml:176:40: property "workflow_repository" is not defined in object type {check_run_id: number; container: {id: string; network: string}; services: {string => {id: string; network: string; ports: {string => string}}}; status: string} [expression]
+    |
+176 |           JOB_WORKFLOW_REPOSITORY: ${{ job.workflow_repository }}
+    |                                        ^~~~~~~~~~~~~~~~~~~~~~~
+.github\workflows\ship-validate.lock.yml:177:33: property "workflow_sha" is not defined in object type {check_run_id: number; container: {id: string; network: string}; services: {string => {id: string; network: string; ports: {string => string}}}; status: string} [expression]
+    |
+177 |           JOB_WORKFLOW_SHA: ${{ job.workflow_sha }}
+    |                                 ^~~~~~~~~~~~~~~~
+.github\workflows\ship-validate.lock.yml:178:33: property "workflow_ref" is not defined in object type {check_run_id: number; container: {id: string; network: string}; services: {string => {id: string; network: string; ports: {string => string}}}; status: string} [expression]
+    |
+178 |           JOB_WORKFLOW_REF: ${{ job.workflow_ref }}
+    |                                 ^~~~~~~~~~~~~~~~
+.github\workflows\ship-validate.lock.yml:179:39: property "workflow_file_path" is not defined in object type {check_run_id: number; container: {id: string; network: string}; services: {string => {id: string; network: string; ports: {string => string}}}; status: string} [expression]
+    |
+179 |           JOB_WORKFLOW_FILE_PATH: ${{ job.workflow_file_path }}
+    |                                       ^~~~~~~~~~~~~~~~~~~~~~
+.github\workflows\ship-validate.lock.yml:203:39: property "workflow_ref" is not defined in object type {check_run_id: number; container: {id: string; network: string}; services: {string => {id: string; network: string; ports: {string => string}}}; status: string} [expression]
+    |
+203 |           GH_AW_INFO_WORKFLOW_ID: ${{ job.workflow_ref }}
+    |                                       ^~~~~~~~~~~~~~~~
+.github\workflows\ship-validate.lock.yml:204:40: property "workflow_sha" is not defined in object type {check_run_id: number; container: {id: string; network: string}; services: {string => {id: string; network: string; ports: {string => string}}}; status: string} [expression]
+    |
+204 |           GH_AW_INFO_WORKFLOW_SHA: ${{ job.workflow_sha }}
+    |                                        ^~~~~~~~~~~~~~~~
+.github\workflows\ship-validate.lock.yml:603:5: unexpected key "cache-mode" for "job" section. expected one of "concurrency", "container", "continue-on-error", "defaults", "env", "environment", "if", "name", "needs", "outputs", "permissions", "runs-on", "secrets", "services", "snapshot", "steps", "strategy", "timeout-minutes", "uses", "with" [syntax-check]
+    |
+603 |     cache-mode: read
+    |     ^~~~~~~~~~~
+.github\workflows\ship-validate.lock.yml:1471:7: unexpected key "queue" for "concurrency" section. expected one of "cancel-in-progress", "group" [syntax-check]
+     |
+1471 |       queue: max
+     |       ^~~~~~

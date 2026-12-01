@@ -1,0 +1,68 @@
+{
+  "kind": "reproductions-of-defects-not-success-tests",
+  "results": [
+    {
+      "probe": "mode-change-before-claim",
+      "observed": {
+        "writes": 1,
+        "mode": "observe",
+        "requestGeneration": 0,
+        "stateGeneration": 1
+      },
+      "unsafeBehaviorReproduced": true
+    },
+    {
+      "probe": "policy-check-self-dependency",
+      "cases": [
+        {
+          "priorPolicyCheck": "absent",
+          "outcome": "eligible"
+        },
+        {
+          "priorPolicyCheck": "failure",
+          "outcome": "eligible"
+        },
+        {
+          "priorPolicyCheck": "success",
+          "outcome": "eligible"
+        }
+      ],
+      "resolved": true
+    },
+    {
+      "probe": "aggregate-approval-without-human-or-freshness-proof",
+      "evidence": {
+        "rulesKnown": true,
+        "humanRequirementsSatisfied": false,
+        "humanApprovers": [],
+        "requiresCodeOwners": false,
+        "staleApprovalsDismissed": false,
+        "policyCheckRequired": false,
+        "requiresSignatures": false,
+        "requiresLinearHistory": false
+      },
+      "resolved": true
+    },
+    {
+      "probe": "nested-control-file-repair",
+      "path": "docs/AGENTS.md",
+      "controlsChanged": true,
+      "accepted": true,
+      "unsafeBehaviorReproduced": true
+    },
+    {
+      "probe": "negative-threat-verdict",
+      "observed": {
+        "conclusion": "failure",
+        "capturedComplete": true
+      },
+      "unsafeBehaviorReproduced": true
+    },
+    {
+      "probe": "comment-after-approval",
+      "before": true,
+      "after": false,
+      "unsafeBehaviorReproduced": true
+    }
+  ]
+}

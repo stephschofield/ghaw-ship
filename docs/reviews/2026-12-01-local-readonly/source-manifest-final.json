@@ -1,0 +1,167 @@
+[
+  {
+    "path": ".github/aw/actions-lock.json",
+    "sha256": "5B1413C22F5042B971C3A2931090062691ABC9B2C9A63977D986A85DE1EE30B9",
+    "lines": 9
+  },
+  {
+    "path": ".github/ghaw-ship/config.json",
+    "sha256": "E2C189685B70BE8F8E270CC1331C2A5A3DD39C68AAB6C34B8A8AC3066EAB32E7",
+    "lines": 40
+  },
+  {
+    "path": ".github/ghaw-ship/policy.json",
+    "sha256": "058090733251FEDDB1BACEA36F374A3244B7F7E914F932A8738EBD441E462995",
+    "lines": 13
+  },
+  {
+    "path": ".github/ghaw-ship/state-template.json",
+    "sha256": "7BA7BD627DA129DD1FB304075A6E7D3C7317E53EED8832BD6AE9B7CFC654FA25",
+    "lines": 5
+  },
+  {
+    "path": ".github/workflows/shared/ship-agent.md",
+    "sha256": "E145B6DD3B47858CB4099499019399793464FD99601BE9C41B501E9D487532A0",
+    "lines": 72
+  },
+  {
+    "path": ".github/workflows/ship-control.yml",
+    "sha256": "EFCA5B102F0422A01FA47FF1D2EA7B1E9894D9E88E8720EA26FA2811E0D32FDF",
+    "lines": 133
+  },
+  {
+    "path": ".github/workflows/ship-discover.lock.yml",
+    "sha256": "D1EF5C0499A22624D9BBAB6C746BB17E943D3415058FE99576B07FBAAB750E21",
+    "lines": 2357
+  },
+  {
+    "path": ".github/workflows/ship-discover.md",
+    "sha256": "8067336007607B1CAE5283A22AA7AB682A9C69CF942C29CA8F70407EDCC6B067",
+    "lines": 109
+  },
+  {
+    "path": ".github/workflows/ship-events.yml",
+    "sha256": "3C0986E5671C270201F6D1913F634BB6C665B084733418E0DE47AD82BAB1D4D0",
+    "lines": 17
+  },
+  {
+    "path": ".github/workflows/ship-steward.lock.yml",
+    "sha256": "00E587A222545CF178DC2F3FD18CF7EA5256415E5DCE842A9EE8CB8944060DEB",
+    "lines": 2628
+  },
+  {
+    "path": ".github/workflows/ship-steward.md",
+    "sha256": "82DA067D9E59C860A732A6EF4C2A72906DB2792694A6B1121170472414BB5D89",
+    "lines": 226
+  },
+  {
+    "path": ".github/workflows/ship-validate.lock.yml",
+    "sha256": "D634B1EE228204452E2A8330D3CAC8DD208A254CF8C971CBEEF7FF85B477EFCD",
+    "lines": 2418
+  },
+  {
+    "path": ".github/workflows/ship-validate.md",
+    "sha256": "5FCD5D49E040F2D9B2118409719483D7562A75612463785884F746DC29395F4D",
+    "lines": 141
+  },
+  {
+    "path": "README.md",
+    "sha256": "2771B291D7BF2F882A2302E442F8A360CD030140159405462F504915C11D7BEF",
+    "lines": 71
+  },
+  {
+    "path": "docs/architecture.md",
+    "sha256": "11070AE7C6955A84722BFA918C594F58081E4DDAC5F5C260EA95B2A7BE29628E",
+    "lines": 189
+  },
+  {
+    "path": "docs/operations.md",
+    "sha256": "11547E9156E9A564E7116E6C8A27542FF97A53A73504A762652E2C621F6246C9",
+    "lines": 143
+  },
+  {
+    "path": "docs/verification/node-tests.tap",
+    "sha256": "F718E041D4CE76BA9301A60D78C9100F025FB2C4251564EC47F6901A77831830",
+    "lines": 1032
+  },
+  {
+    "path": "scripts/ghaw-ship/controller.mjs",
+    "sha256": "9471BEBF837AD0F8C0D340B97B64837036B61AF6540EF283D34B257C76E918F2",
+    "lines": 148
+  },
+  {
+    "path": "scripts/ghaw-ship/core.mjs",
+    "sha256": "4D4D40AB59DE80C9E278C9523B2D8D061214EA366155566BD380B9FED413EE4B",
+    "lines": 248
+  },
+  {
+    "path": "scripts/ghaw-ship/github.mjs",
+    "sha256": "F168A23595E13D683E17466FA634073CE4D3AF3CEBC30F1A3D12A8FA6F8B43F2",
+    "lines": 260
+  },
+  {
+    "path": "scripts/ghaw-ship/io.mjs",
+    "sha256": "5CD986E607ACCD4F5A6F0218AD5EC96189F6814EFF07EDA92F399CBC8BCFC2E1",
+    "lines": 29
+  },
+  {
+    "path": "scripts/ghaw-ship/publisher.mjs",
+    "sha256": "93A0CF6DEAE8798AEF34833D98B9F03C4501827501C01A7B885AF1D6D6020802",
+    "lines": 137
+  },
+  {
+    "path": "scripts/ghaw-ship/repair.mjs",
+    "sha256": "44D13873A0332075804C1709F8A93892434BFB1195B77D57AC94A9819B8A38ED",
+    "lines": 234
+  },
+  {
+    "path": "scripts/ghaw-ship/ship.mjs",
+    "sha256": "910F771FD3A75F80C196AA534362F35548121D95BB31B7DF5261A549338C7D13",
+    "lines": 38
+  },
+  {
+    "path": "scripts/ghaw-ship/worker.mjs",
+    "sha256": "6D747ECE2B3D39114609E722A9F96016AB43E0B15A3EE4246F5839E92D01694D",
+    "lines": 75
+  },
+  {
+    "path": "tests/.gitignore",
+    "sha256": "09746FB459986A4D4B212D0E2F7609C38C0CFE4F458649522CD423B5ADA2D97A",
+    "lines": 2
+  },
+  {
+    "path": "tests/container.test.mjs",
+    "sha256": "FE10697E787B3331CE3D01DEF023918F7C90FC961C5EE96246948C2690781D19",
+    "lines": 53
+  },
+  {
+    "path": "tests/controller.test.mjs",
+    "sha256": "384B86621B7C205286D648F57A788EF3279462001586E96D4862E8E584CB3B3D",
+    "lines": 100
+  },
+  {
+    "path": "tests/core.test.mjs",
+    "sha256": "CDF66A68C079FE253ED43E525F3186A7D05023F5ED9698F3DF80AC86D2B5F01C",
+    "lines": 130
+  },
+  {
+    "path": "tests/github.test.mjs",
+    "sha256": "3B6023D1FDDABA53A29C4DD26FDB70FD0E04E04157F906607668DB5948C165D1",
+    "lines": 67
+  },
+  {
+    "path": "tests/publication.test.mjs",
+    "sha256": "0C1FD3AA120DA760D0BBF9C4102CDB2EB6EEE24756084DBD21F18A332AAE0FD1",
+    "lines": 151
+  },
+  {
+    "path": "tests/repair.test.mjs",
+    "sha256": "1C0ADC05F091A36B6FBBCB2E1DF7E7D3C4CC3F1C941DE77A324D5C0B9C966F32",
+    "lines": 70
+  },
+  {
+    "path": "tests/workflows.test.mjs",
+    "sha256": "008601683657B6CC86330D1BD115F9DBFC29E58069070AEA5502A3CC84E8458D",
+    "lines": 70
+  }
+]
